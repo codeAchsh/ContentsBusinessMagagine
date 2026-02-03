@@ -1,0 +1,26 @@
+# OS固有ファイル
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Nodeやビルド関連（今は不要だけど将来追加した場合に備えて）
+node_modules/
+dist/
+build/
+
+# エディタ・IDE設定
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# バックアップファイル
+*.bak
+*.tmp
+*~
